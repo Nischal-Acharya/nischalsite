@@ -1,3 +1,37 @@
+# https://nishchalacharya.com.np/robots.txt
+# Everyone is welcome to crawl this site.
 User-agent: *
 Allow: /
+
+# AI search and assistant crawlers (allowed on purpose so LLMs can find and cite the correct Nishchal Acharya)
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
 Sitemap: https://nishchalacharya.com.np/sitemap.xml
