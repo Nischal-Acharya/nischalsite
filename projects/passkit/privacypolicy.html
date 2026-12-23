@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PassKit — Disclaimer &amp; Privacy Policy</title>
+  <style>
+    :root {
+      --bg-color: #141414;
+      --surface-color: #1e1e1e;
+      --text-primary: #f3f4f6;
+      --text-secondary: #9ca3af;
+      --border-color: #2e2e2e;
+      --accent-color: #60a5fa;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-color);
+      color: var(--text-primary);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      padding: 3rem 1.5rem;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      background-color: var(--surface-color);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 2.5rem;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border-color);
+      padding-bottom: 1.25rem;
+      margin-bottom: 2rem;
+    }
+
+    h1 {
+      font-size: 1.5rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+
+    .version {
+      display: inline-block;
+      margin-top: 0.35rem;
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+    }
+
+    section {
+      margin-bottom: 1.75rem;
+    }
+
+    section:last-of-type {
+      margin-bottom: 0;
+    }
+
+    h2 {
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-bottom: 0.45rem;
+    }
+
+    p {
+      font-size: 0.95rem;
+      color: var(--text-secondary);
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.85rem;
+      background-color: #27272a;
+      color: #e5e7eb;
+      padding: 0.15rem 0.4rem;
+      border-radius: 4px;
+      word-break: break-all;
+    }
+
+    ul {
+      margin-top: 0.65rem;
+      padding-left: 1.25rem;
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+    }
+
+    li {
+      margin-bottom: 0.4rem;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Disclaimer &amp; Privacy Policy</h1>
+      <span class="version">PassKit v1.0.0</span>
+    </header>
+
+    <section>
+      <h2>Privacy &amp; Network Disclosure</h2>
+      <p>
+        PassKit contains zero analytics, zero ads, and zero telemetry. Optional network requests occur only for user-triggered actions and toggleable features:
+      </p>
+      <ul>
+        <li>
+          <strong>Password Breach Checks:</strong> <code>api.pwnedpasswords.com/range/{5-char-SHA1-prefix}</code>
+        </li>
+        <li>
+          <strong>Email Breach Analytics:</strong> <code>api.xposedornot.com/v1/breach-analytics</code> or <code>haveibeenpwned.com/api/v3/breachedaccount</code> (using your own API key)
+        </li>
+        <li>
+          <strong>Website Favicons:</strong> <code>www.google.com/s2/favicons</code> for saved URLs (toggleable in Settings)
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Provided "As Is" Without Warranty</h2>
+      <p>
+        PassKit is open-source software provided "as is", without warranty of any kind, express or implied. Use it at your own risk.
+      </p>
+    </section>
+
+    <section>
+      <h2>Not Independently Security-Audited</h2>
+      <p>
+        PassKit has not undergone an independent third-party cryptographic security audit. If your threat model requires independently audited software, consider an audited alternative such as Bitwarden, KeePassXC, or 1Password.
+      </p>
+    </section>
+
+    <section>
+      <h2>Zero Password Recovery</h2>
+      <p>
+        Your vault is encrypted locally using a random 256-bit Vault Key wrapped by your master password via Argon2id. If you lose or forget your master password, your data cannot be recovered. No developer, server, or support team can reset it.
+      </p>
+    </section>
+
+    <section>
+      <h2>Your Responsibility for Backups &amp; Device Security</h2>
+      <p>
+        You are solely responsible for maintaining encrypted backups and keeping your device secure. Malware, spyware, compromised browsers, keyloggers, or weak master passwords can defeat any client-side encryption.
+      </p>
+    </section>
+
+    <section>
+      <h2>Breach Checking Limits</h2>
+      <p>
+        Password and email breach checks rely on third-party services and are not exhaustive. A result of "not found" does not guarantee an account or password is safe.
+      </p>
+    </section>
+
+    <section>
+      <h2>Lawful Use of Tools</h2>
+      <p>
+        Hash, encoding, and encryption utilities are provided for legitimate personal, educational, and defensive security use. You are responsible for complying with applicable local laws regarding encryption.
+      </p>
+    </section>
+  </main>
+</body>
+</html>
+```[cite: 1, 2]
+
+Would you like any extra sections added—such as a contact email, repository link, or effective date—or do you prefer a light theme or Tailwind CSS version?
